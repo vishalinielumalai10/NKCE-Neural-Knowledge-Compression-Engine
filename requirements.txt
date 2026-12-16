@@ -1,0 +1,16 @@
+torch
+transformers
+sentence-transformers
+numpy
+pandas
+scikit-learn
+faiss-cpu
+networkx
+pypdf
+tqdm
+matplotlib
+seaborn
+fastapi
+uvicorn
+pydantic
+pytest
